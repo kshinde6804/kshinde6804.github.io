@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlockIt Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE formal document, calm and short
+   IDEA the game's own board: a privacy notice printed on BlockIt's night grid
+   PICTURE a 3x3 board of lit cells sitting inside a phone outline: everything stays on the device
+   COLOUR fixed night palette from the app: navy ground, teal lit cells, soft white ink
+   TYPE Nunito 900 (rounded, like the app's titles) + Inter
+   LAYOUT title and summary left, phone picture right on a laptop; stacked title, picture, text on a phone */
+:root{color-scheme:dark;--bg:#0e1524;--panel:#162033;--line:#26324a;--ink:#eef3fb;--soft:#a9b6cc;--teal:#3ee6c8;--teal2:#2bb9a1}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:96px 96px;background-attachment:fixed;color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font:900 clamp(34px,5vw,52px)/1.05 Nunito,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font:800 22px/1.2 Nunito,system-ui,sans-serif;margin:0 0 8px}
+.lede{font-size:19px;color:var(--ink);margin:0 0 10px;max-width:34em}
+.date{color:var(--soft);margin:0}
+.fig{position:relative;aspect-ratio:3/4;max-height:420px;margin-inline:auto;width:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:28px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.fact b{display:block;font:800 18px/1.2 Nunito,system-ui,sans-serif;color:var(--teal)}
+.fact span{color:var(--soft);font-size:15px}
+.body{background:var(--panel);border-top:1px solid var(--line)}
+section{max-width:68ch;margin:0 auto 30px}
+section:last-child{margin-bottom:0}
+p,li{color:var(--ink)}
+ul{padding-left:1.2em;margin:6px 0}
+li{margin:4px 0}
+a{color:var(--teal)}
+a:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+footer{color:var(--soft);font-size:14px;text-align:center}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.fig{max-height:300px;max-width:240px;grid-row:2}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>BlockIt privacy policy</h1>
+      <p class="lede">Your progress stays on your iPhone. BlockIt has no account and we collect nothing ourselves. When you run out of hints and BlockIt offers a video for more, Google provides the advertisement and collects some data to do so.</p>
+      <p class="date">Effective 11 December 2026, for version 1.2 and later</p>
+      <div class="facts">
+        <div class="fact"><b>No account</b><span>Nothing to sign up for or sign in to.</span></div>
+        <div class="fact"><b>Plays offline</b><span>Only videos, their consent check and purchases use the internet.</span></div>
+        <div class="fact"><b>Ads by choice</b><span>A video plays only when you ask for one, and is never personalized.</span></div>
+      </div>
+    </div>
+    <div class="fig" aria-hidden="true">
+      <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="cell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5af0d6"/><stop offset="1" stop-color="#2fd3b7"/></linearGradient>        </defs>
+        <rect x="50" y="10" width="200" height="380" rx="38" fill="#0a101c" stroke="#3a4866" stroke-width="4"/>
+        <rect x="118" y="26" width="64" height="16" rx="8" fill="#1a2335"/>
+        <rect x="64" y="104" width="172" height="172" rx="22" fill="#121b2c" stroke="#2bb9a1" stroke-width="3"/>
+        <g id="cells"></g>
+        <rect x="112" y="366" width="76" height="5" rx="2.5" fill="#3a4866"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="band body">
+  <section>
+    <h2>What BlockIt stores, and where</h2>
+    <p>To remember your game, BlockIt saves a small amount of information in the app's own storage on your device:</p>
+    <ul>
+      <li>which puzzles you have solved, and a board you left half-finished</li>
+      <li>your Daily flip streak and best Rush score</li>
+      <li>levels you build in the Workshop</li>
+      <li>your settings, such as sound and Beginner mode</li>
+      <li>your hints, including hints you bought or earned from videos</li>
+    </ul>
+    <p>This information never leaves your device through BlockIt. We cannot see it, and nobody else receives it from us. If you back up your iPhone with iCloud or a computer, Apple may include it in that backup, under your own Apple account.</p>
+  </section>
+  <section>
+    <h2>Videos for hints (advertising)</h2>
+    <p>When you are out of hints, BlockIt offers a video advertisement in exchange for hints. It is optional, and no other advertising appears in the game. The videos come from Google AdMob, and to load and show them BlockIt includes Google's Mobile Ads software.</p>
+    <p>BlockIt gets a video ready when the Hints sheet opens, before you tap, so it can play at once. When BlockIt loads or shows a video, Google collects, from your device:</p>
+    <ul>
+      <li>your IP address, from which it estimates your general location (such as country or city)</li>
+      <li>device and advertising identifiers, and basic device details such as model and iOS version</li>
+      <li>how you interact with the advertisement, such as whether it was shown, watched or tapped</li>
+      <li>diagnostic information, such as crash and performance data from the advertising software</li>
+    </ul>
+    <p>Google uses this to deliver and measure advertisements, limit how often you see one, and prevent fraud. BlockIt asks Google for non-personalized advertisements only, limited to content rated for a general audience, and it never asks for permission to track you across other companies' apps and websites. We do not receive this data ourselves. <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
+    <p>In the European Economic Area, the United Kingdom and Switzerland, Google's consent form appears before the first video. Each time BlockIt opens, it asks Google whether that form is required where you are; like any internet request, this one carries your IP address. You can change your answer at any time under Settings, Privacy choices, in the game.</p>
+  </section>
+  <section>
+    <h2>Buying hints</h2>
+    <p>Hint packs are bought through Apple's App Store. Apple handles the payment; BlockIt never sees your name, Apple account or payment details. BlockIt receives only Apple's confirmation of the purchase, and keeps the hints on your device.</p>
+  </section>
+  <section>
+    <h2>What BlockIt does not do</h2>
+    <ul>
+      <li>It has no accounts, chat or web content, and it does not use analytics.</li>
+      <li>It does not sell personal information, and we operate no servers that receive your data.</li>
+      <li>It does not ask for access to your location, contacts, photos, camera or microphone.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Children</h2>
+    <p>BlockIt is not directed at children under 13, and we collect no information from anyone ourselves. Advertisements are limited to content rated for a general audience and are not personalized.</p>
+  </section>
+  <section>
+    <h2>Deleting your data</h2>
+    <p>Delete the BlockIt app from your device and everything it stored is removed with it, including unused hints. For data Google holds, see Google's link above.</p>
+  </section>
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:blockit.support@gmail.com">blockit.support@gmail.com</a></p>
+  </section>
+</main>
+
+<footer class="band">© 2026 Kunal Shinde. BlockIt is a single-player puzzle game for iPhone.</footer>
+
+<script>
+{
+  const g = document.getElementById('cells');
+  const lit = [1,1,1, 1,0,1, 1,1,1];
+  g.innerHTML = lit.map((on, i) => {
+    const x = 76 + (i % 3) * 52, y = 116 + Math.floor(i / 3) * 52;
+    return on
+      ? `<rect x="${x}" y="${y}" width="44" height="44" rx="11" fill="url(#cell)"/><rect x="${x+7}" y="${y+6}" width="24" height="8" rx="4" fill="#bff8ec" opacity=".7"/>`
+      : `<rect x="${x}" y="${y}" width="44" height="44" rx="11" fill="#1d2738" stroke="#2c3850"/>`;
+  }).join('');
+}
+</script>
+</body>
+</html>

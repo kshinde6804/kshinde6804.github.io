@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlockIt Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@800;900&family=Inter:wght@400;600&display=swap">
+<style>
+/* VOICE helpful, short, plain
+   IDEA the game's own board: a help page printed on BlockIt's night grid
+   PICTURE a 3x3 board of lit cells inside a phone outline, the game itself
+   COLOUR fixed night palette from the app: navy ground, teal lit cells, soft white ink
+   TYPE Nunito 900 (rounded, like the app's titles) + Inter
+   LAYOUT title and summary left, phone picture right on a laptop; stacked title, picture, text on a phone */
+:root{color-scheme:dark;--bg:#0e1524;--panel:#162033;--line:#26324a;--ink:#eef3fb;--soft:#a9b6cc;--teal:#3ee6c8;--teal2:#2bb9a1}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:96px 96px;background-attachment:fixed;color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font:900 clamp(34px,5vw,52px)/1.05 Nunito,system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h3{font:800 19px/1.25 Nunito,system-ui,sans-serif;margin:0 0 4px}
+h2{font:800 22px/1.2 Nunito,system-ui,sans-serif;margin:0 0 8px}
+.lede{font-size:19px;color:var(--ink);margin:0 0 10px;max-width:34em}
+.date{color:var(--soft);margin:0}
+.fig{position:relative;aspect-ratio:3/4;max-height:420px;margin-inline:auto;width:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:28px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.fact b{display:block;font:800 18px/1.2 Nunito,system-ui,sans-serif;color:var(--teal)}
+.fact a{font-size:15px}
+.fact span{color:var(--soft);font-size:15px}
+.body{background:var(--panel);border-top:1px solid var(--line)}
+section{max-width:68ch;margin:0 auto 30px}
+.q{margin:0 0 20px}
+section:last-child{margin-bottom:0}
+p,li{color:var(--ink)}
+ul{padding-left:1.2em;margin:6px 0}
+li{margin:4px 0}
+a{color:var(--teal)}
+a:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+footer{color:var(--soft);font-size:14px;text-align:center}
+@media(max-width:700px){.top{grid-template-columns:minmax(0,1fr)}.fig{max-height:300px;max-width:240px;grid-row:2}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap top">
+    <div>
+      <h1>BlockIt support</h1>
+      <p class="lede">Questions, bug reports or ideas? Email us and we will get back to you.</p>
+      <div class="facts">
+        <div class="fact"><b>Email</b><a href="mailto:blockit.support@gmail.com">blockit.support@gmail.com</a></div>
+        <div class="fact"><b>Reporting a bug?</b><span>Include your iPhone model, iOS version and the level name, e.g. Floe 13.</span></div>
+      </div>
+    </div>
+    <div class="fig" aria-hidden="true">
+      <svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <linearGradient id="cell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5af0d6"/><stop offset="1" stop-color="#2fd3b7"/></linearGradient>        </defs>
+        <rect x="50" y="10" width="200" height="380" rx="38" fill="#0a101c" stroke="#3a4866" stroke-width="4"/>
+        <rect x="118" y="26" width="64" height="16" rx="8" fill="#1a2335"/>
+        <rect x="64" y="104" width="172" height="172" rx="22" fill="#121b2c" stroke="#2bb9a1" stroke-width="3"/>
+        <g id="cells"></g>
+        <rect x="112" y="366" width="76" height="5" rx="2.5" fill="#3a4866"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<main class="band body">
+  <section>
+    <h2>Common questions</h2>
+    <div class="q"><h3>How do I play?</h3><p>Drag a piece from the tray onto the board. Every cell it covers flips between lit and unlit. Light every cell to solve the puzzle. On Classic levels each row and column also shows a count that drops as you cover its cells; bring every count to zero.</p></div>
+    <div class="q"><h3>I'm stuck on a level.</h3><p>Tap the lightbulb (Hints). It places the next piece of the solution, or takes back a piece that doesn't belong. You get five hints a day. Undo, Redo and Reset are unlimited, and Beginner mode in Settings tells you after each move whether the board can still be solved.</p></div>
+    <div class="q"><h3>How do I open the next campaign or row?</h3><p>Solve one puzzle in a campaign to open the next campaign. Solve three puzzles in a row to open the row below it.</p></div>
+    <div class="q"><h3>When does the Daily flip change?</h3><p>A new board arrives every calendar day, and it is the same board for every player. Solve it on consecutive days to grow your streak.</p></div>
+    <div class="q"><h3>Can I move my progress to a new iPhone?</h3><p>Progress is saved only on your device, with no account or cloud sync. Restoring your new iPhone from an iCloud or computer backup of the old one normally brings it across.</p></div>
+    <div class="q"><h3>How do I get more hints?</h3><p>Five hints arrive every day. When you run out, the Hints screen offers a video advertisement for 5 more, or hint packs to buy. Hints from videos and packs never expire.</p></div>
+    <div class="q"><h3>I bought hints and they are gone.</h3><p>Bought hints are kept on your device only. They move to a new iPhone when you restore it from a backup, but deleting BlockIt removes them and they cannot be restored afterwards. If a purchase was charged and no hints arrived, open BlockIt while online and they will be delivered; if not, email us.</p></div>
+    <div class="q"><h3>How do I get a refund?</h3><p>Apple handles all purchases. Request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></div>
+    <div class="q"><h3>Does BlockIt need the internet?</h3><p>Not to play. Only videos for hints and hint packs need a connection.</p></div>
+    <div class="q"><h3>I lost my progress.</h3><p>Deleting the app deletes its saved progress, and there is no online copy to restore. Restoring the device from a backup taken before the deletion is the only way to get it back.</p></div>
+  </section>
+  <section>
+    <h2>Privacy</h2>
+    <p>Your progress stays on your device. Read the <a href="privacy.html">privacy policy</a>.</p>
+  </section>
+</main>
+
+<footer class="band">© 2026 Kunal Shinde. BlockIt is a single-player puzzle game for iPhone.</footer>
+
+<script>
+{
+  const g = document.getElementById('cells');
+  const lit = [1,1,1, 1,0,1, 1,1,1];
+  g.innerHTML = lit.map((on, i) => {
+    const x = 76 + (i % 3) * 52, y = 116 + Math.floor(i / 3) * 52;
+    return on
+      ? `<rect x="${x}" y="${y}" width="44" height="44" rx="11" fill="url(#cell)"/><rect x="${x+7}" y="${y+6}" width="24" height="8" rx="4" fill="#bff8ec" opacity=".7"/>`
+      : `<rect x="${x}" y="${y}" width="44" height="44" rx="11" fill="#1d2738" stroke="#2c3850"/>`;
+  }).join('');
+}
+</script>
+</body>
+</html>
